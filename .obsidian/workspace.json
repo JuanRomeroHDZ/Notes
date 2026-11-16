@@ -47,13 +47,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "HackTheBox/03 - Footprinting/03.3 - Host Based Enumeration/3.3.1. Interactive - FTP.md",
+                "file": "HackTheBox/Labs/HTB/01-TwoMillion.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "3.3.1. Interactive - FTP"
+              "title": "01-TwoMillion"
             }
           }
         ],
@@ -236,9 +236,11 @@
   },
   "active": "f66a538c45a13f35",
   "lastOpenFiles": [
+    "HackTheBox/03 - Footprinting/03.4 - Remote Management Protocols/3.4.1. Theory - Linux Remote Management Protocols.md",
+    "Labs/001 - tproot/Resolución.md",
+    "HackTheBox/03 - Footprinting/03.3 - Host Based Enumeration/3.3.1. Interactive - FTP.md",
     "HackTheBox/03 - Footprinting/03.3 - Host Based Enumeration/3.3.2. Interactive - SMB.md",
     "HackTheBox/03 - Footprinting/03.3 - Host Based Enumeration/3.3.3. Interactive - NFS.md",
-    "HackTheBox/03 - Footprinting/03.4 - Remote Management Protocols/3.4.1. Theory - Linux Remote Management Protocols.md",
     "Pasted image 20261108170247.png",
     "Pasted image 20261108170106.png",
     "HackTheBox/Images/Pasted image 20261108162145.png",
@@ -272,7 +274,6 @@
     "HackTheBox/Knowledge/Tools",
     "HackTheBox/Knowledge/Cheat Sheets/FTP.md",
     "HackTheBox/Knowledge/Cheat Sheets/cURL.md",
-    "HackTheBox/03 - Footprinting/03.3 - Host Based Enumeration/3.3.1. Interactive - FTP.md",
     "upload.sh",
     "HackTheBox/03 - Footprinting/03.5 - Skills Assessment",
     "HackTheBox/03 - Footprinting/03.4 - Remote Management Protocols",
