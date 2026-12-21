@@ -47,13 +47,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "HackTheBox/04 - Information Gathering - Web Edition/04.3 - DNS & Subdomains/4.3.5. Interactive - DNS Zone Transfers.md",
+                "file": "HackTheBox/04 - Information Gathering - Web Edition/04.3 - DNS & Subdomains/4.3.6. Interactive - Virtual Hosts.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "4.3.5. Interactive - DNS Zone Transfers"
+              "title": "4.3.6. Interactive - Virtual Hosts"
             }
           }
         ],
@@ -116,7 +116,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 357.5
+    "width": 357.5,
+    "collapsed": true
   },
   "right": {
     "id": "0532028f76764542",
@@ -235,8 +236,11 @@
   },
   "active": "ad74ac678c5e3b27",
   "lastOpenFiles": [
-    "HackTheBox/04 - Information Gathering - Web Edition/04.3 - DNS & Subdomains/4.3.4. Interactive - Subdomain Bruteforcing.md",
+    "Pasted image 20261220172427.png",
     "HackTheBox/04 - Information Gathering - Web Edition/04.3 - DNS & Subdomains/4.3.5. Interactive - DNS Zone Transfers.md",
+    "HackTheBox/04 - Information Gathering - Web Edition/04.3 - DNS & Subdomains/4.3.6. Interactive - Virtual Hosts.md",
+    "Pasted image 20261219224634.png",
+    "HackTheBox/04 - Information Gathering - Web Edition/04.3 - DNS & Subdomains/4.3.4. Interactive - Subdomain Bruteforcing.md",
     "HackTheBox/04 - Information Gathering - Web Edition/04.3 - DNS & Subdomains/4.3.3. Theory - Subdomains.md",
     "HackTheBox/04 - Information Gathering - Web Edition/04.3 - DNS & Subdomains/4.3.2. Interactive - Digging DNS.md",
     "HackTheBox/04 - Information Gathering - Web Edition/04.3 - DNS & Subdomains/4.3.1. Theory - DNS.md",
@@ -269,16 +273,13 @@
     "HackTheBox/03 - Footprinting/03.3 - Host Based Enumeration/3.3.1. Interactive - FTP.md",
     "HackTheBox/03 - Footprinting/03.3 - Host Based Enumeration/3.3.7. Interactive - SNMP.md",
     "HackTheBox/Images/Pasted image 20261108170247.png",
-    "HackTheBox/03 - Footprinting/03.4 - Remote Management Protocols/3.4.1. Theory - Linux Remote Management Protocols.md",
     "HackTheBox/Images/Pasted image 20261108170106.png",
     "HackTheBox/Images/Pasted image 20261108162145.png",
     "HackTheBox/Images/Pasted image 20261108155538.png",
     "HackTheBox/Images/Pasted image 20261108142630.png",
     "HackTheBox/Images/Pasted image 20261026191923.png",
-    "HackTheBox/Knowledge/Cheat Sheets/IMAP - POP3.md",
     "HackTheBox/Images/Pasted image 20261108160050.png",
     "HackTheBox/Images/Pasted image 20261108155924.png",
-    "HackTheBox/Images/Pasted image 20260721232059.png",
     "Excalidraw",
     "HackTheBox/Knowledge/Tools",
     "Untitled.canvas"
