@@ -1,16 +1,16 @@
 ---
-tipo: [[WAN]]
+tipo: "WAN"
 tema: Terminología WAN
 estado: Completado
-region: [[Parietal]]
+region: "Parietal"
 ---
-# [[WAN Terminology|Terminología WAN]]
+# Terminología WAN
 Entre los dos puntos de la WAN, es decir, cliente y proveedor, existen varios términos para describir conceptos o estados.
 
-![[Pasted image 20260429221422.png]]
-![[Pasted image 20260429221459.png]]
-![[Pasted image 20260429221527.png]]
-![[Pasted image 20260429221549.png]]
+![Pasted image 20260429221422](images/Pasted%20image%2020260429221422.png)
+![Pasted image 20260429221459](images/Pasted%20image%2020260429221459.png)
+![Pasted image 20260429221527](images/Pasted%20image%2020260429221527.png)
+![Pasted image 20260429221549](images/Pasted%20image%2020260429221549.png)
 
 ## Conceptos de Delimitación
 La terminología WAN segmenta las responsabilidades y el tipo de equipamiento de acuerdo con el extremo de la conexión al que pertenecen:

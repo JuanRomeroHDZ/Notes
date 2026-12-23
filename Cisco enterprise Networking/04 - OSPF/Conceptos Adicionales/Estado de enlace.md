@@ -4,5 +4,5 @@ El estado de enlace es un tipo de protocolo de enrutamiento en redes informát
 - **Información compartida:** Cada router conoce los routers vecinos, el tipo de red (Ethernet, serial) y el coste del enlace.
 - **Mapa topológico:** A diferencia de otros métodos, cada router mantiene una visión completa de la topología de la red (base de datos de estado de enlace).
 - **Convergencia rápida:** Los routers detectan cambios (fallos o nuevas conexiones) y actualizan su mapa casi instantáneamente.
-- **Protocolos comunes:** Los ejemplos principales son [[OSPF]] (Open Shortest Path First) e IS-IS (Intermediate System to Intermediate System).
+- **Protocolos comunes:** Los ejemplos principales son [OSPF](../OSPF.md) (Open Shortest Path First) e IS-IS (Intermediate System to Intermediate System).
 - **Eficiencia:** Se considera superior para redes grandes y complejas, ya que evita bucles y encuentra la ruta más corta (algoritmo SPF).

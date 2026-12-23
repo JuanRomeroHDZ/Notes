@@ -1,5 +1,5 @@
 ## Topology
-![[Pasted image 20260626084942.png]]
+![Pasted image 20260626084942](Images/Pasted%20image%2020260626084942.png)
 
 # 🖥️ ENSA Final - Packet Tracer Assessment
 
@@ -27,11 +27,11 @@
 | **Nombre del Dispositivo**             | **Interfaz** | **Dirección IP**   | **Gateway por Defecto** |
 | -------------------------------------- | ------------ | ------------------ | ----------------------- |
 | **R1**                                 | G0/0/0       | 198.51.100.1/30    | N/A                     |
-| _ERROR: VARIABLE NOT FOUND [[R1Name]]_ | G0/0/1       | 192.168.1.1/24     | N/A                     |
-| _ERROR: VARIABLE NOT FOUND [[R1Name]]_ | G0/0/2       | 64.100.1.1/29      | N/A                     |
+| _ERROR: VARIABLE NOT FOUND R1Name_ | G0/0/1       | 192.168.1.1/24     | N/A                     |
+| _ERROR: VARIABLE NOT FOUND R1Name_ | G0/0/2       | 64.100.1.1/29      | N/A                     |
 | **R2**                                 | G0/0/0       | 198.51.100.2/30    | N/A                     |
-| _ERROR: VARIABLE NOT FOUND [[R2Name]]_ | G0/0/1       | 172.16.2.1/24      | N/A                     |
-| _ERROR: VARIABLE NOT FOUND [[R2Name]]_ | G0/0/2       | 209.165.202.129/27 | N/A                     |
+| _ERROR: VARIABLE NOT FOUND R2Name_ | G0/0/1       | 172.16.2.1/24      | N/A                     |
+| _ERROR: VARIABLE NOT FOUND R2Name_ | G0/0/2       | 209.165.202.129/27 | N/A                     |
 | **S1**                                 | VLAN 1       | 64.100.1.2/29      | 64.100.1.1              |
 | **S2**                                 | VLAN 1       | 192.168.1.2/24     | 192.168.1.1             |
 | **S3**                                 | VLAN 1       | 209.165.202.130/27 | 209.165.202.129         |

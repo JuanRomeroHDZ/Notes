@@ -8,11 +8,11 @@ Cuando se realiza la configuración de OSPF de área única, se deberán corrobo
 - show ip interface brief
 Este comando es para verificar las interfaces deseadas que esten acticas con el direccionamineto IP correcto.
 
-![[Pasted image 20260318200129.png]]
+![Pasted image 20260318200129](images/Pasted%20image%2020260318200129.png)
 - show ip route
 Este comando es para poder verificar que la tabla de enrutaminento contiene todas las rutas esperadas.
 
-![[Pasted image 20260318200536.png]]![[Pasted image 20260318200553.png]]
+![Pasted image 20260318200536](images/Pasted%20image%2020260318200536.png)![Pasted image 20260318200553](images/Pasted%20image%2020260318200553.png)
 
 
 

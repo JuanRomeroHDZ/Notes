@@ -18,7 +18,7 @@ La descripción del paquete de la base de datos contiene una lista abreviada de 
 | Sixth   | Loading       |
 | Seventh | Full          |
 Es más de logica de como inicia un proceso.
-5. ![[Pasted image 20260625224822.png]]
+5. ![Pasted image 20260625224822](Images/Pasted%20image%2020260625224822.png)
 Se supone que el orden por el que empieza es: 1. Prioridad, 2. ID, 3. IP, 4. Loopback IP
 En esta ocasión tenemos:
 
@@ -33,14 +33,14 @@ Como se puede observar, existen dos routers con la misma prioridad, en este caso
 a) Identificar dentro del OSPF al router
 b) Facilitar la participación en la elección del router designado
 6.  Refer to the exhibit. What is the OSPF cost to reach the router A LAN 172.16.1.0/24 from B?
-![[Pasted image 20260625230235.png]]
+![Pasted image 20260625230235](Images/Pasted%20image%2020260625230235.png)
 
 Para calcular el costo es necesario conocer una formula sencilla, el cual sería en esta ocasión: Reference bandwidth / interface bandwidth
 La banda hancha de referencia es 10⁸ que esto es igual a 100,000,000, entonces sería: 100,000,000/1,544,000 dando el resultado de 64. Se puede sacar tambien: 1000 (GB) convirtiendolo a kbs = 1000 * 100, dando: 100,000 y luego entre 1544, dando un resultado de 64.7... En esta ocasión siempre se redondea para abajo, total: 64 y posteriormente se le suma 1 porque solo es 1 salto. Total: 65
 5. Which command will a network engineer issue to verify the configured hello and dead timer intervals on a point-to-point WAN link between two routers that are running OSPFv2?
 Considerando que el punto a punto se realiza en esta ocasión por serial, entonces sería show ip ospf interface serial 0/0/0
 6. Refer to the exhibit. A network administrator has configured OSPFv2 on the two Cisco routers as shown. The routers are unable to form a neighbor adjacency. What should be done to fix the problem?
-![[Pasted image 20260625231435.png]]
+![Pasted image 20260625231435](Images/Pasted%20image%2020260625231435.png)
 Como se puede observar, la red del serial 0/0 tiene 192.168.20.0/30, el router R2 cuenta con la ip 192.168.20.5, por eso es que no lo encuentra, el serial śolo permite un par para la conexión, en esta ocasión se debe cambiar 192.168.20.2 para el router R2
 7. What is a feature of an IPS
 Para que esta sea una respuesta sencilla, debemos comprender que es un IPS, en eta ocasión IPS significa *Intrusion Prevention System*  el cual ayuda a monitorear actividad maliciosa.
